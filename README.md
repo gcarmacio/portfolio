@@ -12,4 +12,4 @@ Mundo Senai 2026:https://github.com/gcarmacio/mundo-senai-2026
 
 Janela de Johari:https://github.com/gcarmacio/Janela-de-Johari
 
-Acesse: https://github.com/gcarmacio/portfolio
+
